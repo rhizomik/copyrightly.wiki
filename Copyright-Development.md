@@ -1,0 +1,28 @@
+# Features and Specifications
+
+Table of planned features per stakeholder. Linked (when available) to their specification based on scenarios.
+
+| STAKEHOLDERS | CREATOR                | REUSER               | USER               | THIRD-PARTY                 |
+|--------------|------------------------|----------------------|--------------------|-----------------------------|
+| F            | [Claim Authorship](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/1.claim-authorship.feature)       | [Search Claim](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/2.search-claim.feature)         | Register           | Retrieve Claims             |
+| E            | [List Own Claims](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/3.list-own-claims.feature)        | Retrieve Claim       | Add Credential     | Retrieve Claim's Evidence   |
+| A            | Upload Evidence        | List Creator Claims  | Disable Credential | Retrieve Claim's Complaints |
+| T            | YouTube Evidence       | Accept Offer         |                    |                             |
+| U            | Twitter Evidence       | Negotiate Offer      |                    |                             |
+| R            | Facebook Evidence      | Check Intended Reuse |                    |                             |
+| E            | Dataset Evidence       |                      |                    |                             |
+| S            | Reuse Offer            |                      |                    |                             |
+|              | Negotiate/Accept Offer |                      |                    |                             |
+|              | File Complaint         |                      |                    |                             |
+
+# Architecture
+
+![CopyrightLY's Architecture](https://rhizomik.github.io/copyrightly/docs/architecture.svg)
+
+# Development Status
+
+## [CopyrightLY's Kanban](https://github.com/rhizomik/copyrightly/projects/1)
+
+## [Acceptance Testing Results](https://rhizomik.github.io/copyrightly/protractor-cucumber_report.html)
+
+## [Deployment](https://copyrightly.rhizomik.net)
