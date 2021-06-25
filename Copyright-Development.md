@@ -17,7 +17,7 @@ Table of planned features per stakeholder. Linked (when available) to their spec
 
 # Architecture
 
-![CopyrightLY's Architecture](https://rhizomik.github.io/copyrightly/docs/architecture.svg)
+<a href="https://rhizomik.github.io/copyrightly/docs/architecture.svg" target="_blank"><img src="https://rhizomik.github.io/copyrightly/docs/architecture.png" width="600px" alt="CopyrightLY's Architecture"/></a>
 
 # Development Status
 
