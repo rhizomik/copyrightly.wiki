@@ -17,14 +17,6 @@ Table of planned features per stakeholder. Linked (when available) to their spec
 |              | Negotiate/Accept Offer |                      |                    |                             |
 |              | File Complaint         |                      |                    |                             |
 
-## Architecture
-
-<a href="https://rhizomik.github.io/copyrightly/images/architecture.svg" target="_blank"><img src="https://rhizomik.github.io/copyrightly/images/architecture.png" width="600px" alt="CopyrightLY's Architecture"/></a>
-
-### Smart Contracts
-
-<img src="https://rhizomik.github.io/copyrightly/images/smartcontracts.svg" alt="CopyrightLY's Smart Contracts"/>
-
 ## Development Status
 
 ### [CopyrightLY's Kanban](https://github.com/rhizomik/copyrightly/projects/1)
@@ -32,3 +24,15 @@ Table of planned features per stakeholder. Linked (when available) to their spec
 ### [Acceptance Testing Results](https://rhizomik.github.io/copyrightly/report/protractor-cucumber_report.html)
 
 ### [Deployment](https://copyrightly.rhizomik.net)
+
+## Architecture
+
+<a href="https://rhizomik.github.io/copyrightly/images/architecture.svg" target="_blank">
+<img src="https://rhizomik.github.io/copyrightly/images/architecture.png" width="800px" alt="CopyrightLY's Architecture"/>
+</a>
+
+### Smart Contracts
+
+<a href="https://rhizomik.github.io/copyrightly/images/smartcontracts.svg" target="_blank">
+<img src="https://rhizomik.github.io/copyrightly/images/smartcontracts.svg" width="800px" alt="CopyrightLY's Smart Contracts"/>
+</a>
