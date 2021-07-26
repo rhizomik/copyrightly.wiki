@@ -6,11 +6,11 @@ Table of planned features per stakeholder. Linked (when available) to their spec
 
 | STAKEHOLDERS | CREATOR                | REUSER               | USER               | THIRD-PARTY                 |
 |--------------|------------------------|----------------------|--------------------|-----------------------------|
-| F            | [Claim Authorship](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/1.claim-authorship.feature)       | [Search Claim](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/2.search-claim.feature)         | Register           | [Retrieve Claims](https://rhizomik.github.io/copyrightly/graphql/#definition-Manifestation)             |
-| E            | [List Own Claims](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/3.list-own-claims.feature)        | [Retrieve Claim](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/4.retrieve-claim.feature)       | Add Credential     | [Retrieve Claim's Evidence](https://rhizomik.github.io/copyrightly/graphql/#definition-UploadEvidence)   |
-| A            | [Upload Evidence](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/5.upload-evidence.feature)        | [List Creator Claims](https://github.com/rhizomik/copyrightly/blob/list-creator-claims/e2e/features/6.list-creator-claims.feature)  | Disable Credential | Retrieve Claim's Complaints |
-| T            | YouTube Evidence       | Accept Offer         | Login              |                             |
-| U            | Twitter Evidence       | Negotiate Offer      | Logout             |                             |
+| F            | [Claim Authorship](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/1.claim-authorship.feature)       | [Search Claim](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/2.search-claim.feature)         | [Login](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/7.login.feature)           | [Retrieve Claims](https://rhizomik.github.io/copyrightly/graphql/#definition-Manifestation)             |
+| E            | [List Own Claims](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/3.list-own-claims.feature)        | [Retrieve Claim](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/4.retrieve-claim.feature)       | Logout     | [Retrieve Claim's Evidence](https://rhizomik.github.io/copyrightly/graphql/#definition-UploadEvidence)   |
+| A            | [Upload Evidence](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/5.upload-evidence.feature)        | [List Creator Claims](https://github.com/rhizomik/copyrightly/blob/main/e2e/features/6.list-creator-claims.feature)  | Register | Retrieve Claim's Complaints |
+| T            | YouTube Evidence       | Accept Offer         | Add Credential              |                             |
+| U            | Twitter Evidence       | Negotiate Offer      | Disable Credential             |                             |
 | R            | Facebook Evidence      | Check Intended Reuse |                    |                             |
 | E            | Dataset Evidence       |                      |                    |                             |
 | S            | Reuse Offer            |                      |                    |                             |
