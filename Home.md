@@ -21,6 +21,8 @@ Table of planned features per stakeholder. Linked (when available) to their spec
 
 ### [CopyrightLY's Kanban](https://github.com/rhizomik/copyrightly/projects/1)
 
+### [Solidity Tests Coverage](https://rhizomik.github.io/copyrightly/report/coverage/)
+
 ### [Acceptance Testing Results](https://rhizomik.github.io/copyrightly/report/protractor-cucumber_report.html)
 
 ### [Deployment](https://copyrightly.rhizomik.net)
