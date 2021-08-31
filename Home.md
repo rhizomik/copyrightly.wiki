@@ -17,30 +17,30 @@ Table of planned features per stakeholder. Linked (when available) to their spec
 <tbody>
   <tr>
     <td>F</td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/1.claim-authorship.feature">Claim Authorship</a></td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/2.search-claim.feature">Search Claim</a></td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/7.login.feature">Login</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/01.claim-authorship.feature">Claim Authorship</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/02.search-claim.feature">Search Claim</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/07.login.feature">Login</a></td>
     <td><a href="https://rhizomik.github.io/copyrightly/graphql/#definition-Manifestation">Retrieve Claims</a></td>
   </tr>
   <tr>
     <td>E</td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/3.list-own-claims.feature">List Own Claims</a></td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/4.retrieve-claim.feature">Retrieve Claim</a></td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/8.logout.feature">Logout</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/03.list-own-claims.feature">List Own Claims</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/04.retrieve-claim.feature">Retrieve Claim</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/08.logout.feature">Logout</a></td>
     <td><a href="https://rhizomik.github.io/copyrightly/graphql/#definition-UploadEvidence">Retrieve Claim's Evidence</a></td>
   </tr>
   <tr>
     <td>A</td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/5.upload-evidence.feature">Upload Evidence</a></td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/6.list-creator-claims.feature">List Creator Claims</a></td>
-    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/9.stake-manifestation.feature">Add Stake to Claim</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/05.upload-evidence.feature">Upload Evidence</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/06.list-creator-claims.feature">List Creator Claims</a></td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/09.stake-manifestation.feature">Add Stake to Claim</a></td>
     <td>Retrieve Claim's Complaints</td>
   </tr>
   <tr>
     <td>T</td>
     <td>YouTube Evidence</td>
     <td>Check Intended Reuse</td>
-    <td>Remove Stake from Claim</td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/10.unstake-manifestation.feature">Remove Stake from Claim</a></td>
     <td></td>
   </tr>
   <tr>
