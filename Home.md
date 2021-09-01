@@ -34,14 +34,14 @@ Table of planned features per stakeholder. Linked (when available) to their spec
     <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/05.upload-evidence.feature">Upload Evidence</a></td>
     <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/06.list-creator-claims.feature">List Creator Claims</a></td>
     <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/09.stake-manifestation.feature">Add Stake to Claim</a></td>
-    <td>Retrieve Claim's Complaints</td>
+    <td><a href="https://rhizomik.github.io/copyrightly/graphql/#definition-ERC20Token">Retrieve CLY Token Details</a></td>
   </tr>
   <tr>
     <td>T</td>
     <td>YouTube Evidence</td>
     <td>Check Intended Reuse</td>
     <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/10.unstake-manifestation.feature">Remove Stake from Claim</a></td>
-    <td></td>
+    <td>Retrieve Claim's Complaints</td>
   </tr>
   <tr>
     <td>U</td>
