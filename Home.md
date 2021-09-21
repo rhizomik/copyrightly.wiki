@@ -38,7 +38,7 @@ Table of planned features per stakeholder. Linked (when available) to their spec
   </tr>
   <tr>
     <td>T</td>
-    <td>YouTube Evidence</td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/11.youtube-evidence.feature">YouTube Evidence</a></td>
     <td>Check Intended Reuse</td>
     <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/10.unstake-manifestation.feature">Remove Stake from Claim</a></td>
     <td>Retrieve Claim's Complaints</td>
@@ -91,5 +91,5 @@ Table of planned features per stakeholder. Linked (when available) to their spec
 ### Smart Contracts
 
 <a href="https://rhizomik.github.io/copyrightly/images/smartcontracts.svg" target="_blank">
-<img src="https://rhizomik.github.io/copyrightly/images/smartcontracts.svg" width="800px" alt="CopyrightLY's Smart Contracts"/>
+<img src="https://rhizomik.github.io/copyrightly/images/smartcontracts.svg" width="1200px" alt="CopyrightLY's Smart Contracts"/>
 </a>
