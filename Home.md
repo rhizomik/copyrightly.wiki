@@ -45,26 +45,28 @@ Table of planned features per stakeholder. Linked (when available) to their spec
   </tr>
   <tr>
     <td>U</td>
-    <td>Reuse Offer</td>
+    <td>License NFT</td>
     <td></td>
     <td>Add Credential</td>
     <td></td>
   </tr>
   <tr>
     <td>R</td>
-    <td colspan="2" align="center">Negotiate Offer</td>
+    <td>File Complaint</td>
+    <td></td>
     <td>Disable Credential</td>
     <td></td>
   </tr>
   <tr>
     <td>E</td>
-    <td colspan="2" align="center">Accept Offer</td>
+    <td></td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>S</td>
-    <td>File Complaint</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
