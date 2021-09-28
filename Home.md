@@ -45,7 +45,7 @@ Table of planned features per stakeholder. Linked (when available) to their spec
   </tr>
   <tr>
     <td>U</td>
-    <td>License NFT</td>
+    <td><a href="https://github.com/rhizomik/copyrightly/blob/main/e2e/features/12.nft-minting.feature">License NFT</a></td>
     <td></td>
     <td>Add Credential</td>
     <td></td>
